@@ -1,10 +1,10 @@
 {
-  "version": "2027.01.01.1528",
-  "last_modified": "2027-01-01T15:28:27Z",
-  "cve_count": 196194,
-  "db_size_uncompressed": "286M",
-  "checksum_sha256": "076a89deb6aa4a6454467ddf8ebe5476e98e706faa55fddd608bfd7e2b59f353",
+  "version": "2027.01.02.1409",
+  "last_modified": "2027-01-02T14:09:33Z",
+  "cve_count": 196270,
+  "db_size_uncompressed": "287M",
+  "checksum_sha256": "f529ca8095e366bc8a257657db03e94881ee749b70197abca646749fde65f56e",
   "source": "MITRE cvelistV5",
-  "date_range_start": "2024-07-01",
-  "date_range_end": "2027-01-01"
+  "date_range_start": "2024-07-02",
+  "date_range_end": "2027-01-02"
 }
